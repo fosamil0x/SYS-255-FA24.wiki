@@ -1,2 +1,2 @@
 # Labs
-* Lab 01 | Environment Setup
+* [[Lab 01 | Environment Setup]]
