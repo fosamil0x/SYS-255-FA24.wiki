@@ -1,4 +1,3 @@
-Lets see if this works
-
-[[lab01]]
-[[lab02]]
+# Tech Journals
+***
+*[[Lab 01]]
