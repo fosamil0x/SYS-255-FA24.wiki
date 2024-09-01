@@ -5,6 +5,7 @@
 This lab involved getting the basics of our vCenter environments up and running. This mostly involved configuring a firewall, getting a workstation up and running, and testing the ability of both machines to connect properly. All of this occurred in vCenter. There were plenty of things that were new to me in this lab, including setting up a firewall, using flags when using commands in cmd/powershell, and creating a local administrator account on a windows machine. Nothing in this lab proved to be too difficult, but there were plenty of places where small mistakes could mess things up.
 
 ### Work Details
+<img width="1440" alt="Screenshot 2024-08-29 at 2 28 34 PM" src="https://github.com/user-attachments/assets/82b0aaf4-23c5-4bed-b140-78c9579b2c95">
 * I used 
 
 ### Lessons Learned
