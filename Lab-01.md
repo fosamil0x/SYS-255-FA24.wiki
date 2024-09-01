@@ -8,6 +8,8 @@ This lab involved getting the basics of our vCenter environments up and running.
 <img width="1279" alt="Screenshot 2024-09-01 at 4 46 52 PM" src="https://github.com/user-attachments/assets/67a4b1fc-12a1-4ff1-985f-24ff811c69d1">
 * I used my firewall VM to configure WAN (em0) and LAN (em1) interfaces with IP addresses. I was able to test the connectivity of my firewall, and whether or not my DNS was working, by pinging champlain.edu.
 
+<img width="828" alt="Screenshot 2024-08-29 at 2 25 57 PM" src="https://github.com/user-attachments/assets/57b58e19-ebd1-4878-ab4a-7ccb05f88a4a">
+* On my workstation, which is connected to the LAN from my firewall, I used powershell to run some simple commands. These commands allowed me to see what my hostname was and what my device's name was, as well as pinging a domain and define important IP addresses for the machine. All of this worked because I manually added a new admin account, changed the name of the device, set a static IP address, and set a preferred DNS.
 
 ### Lessons Learned
 * Be patient and stay focused; there are lots of numbers, strings of text, and areas where I found myself going too quickly or carelessly. This ended up causing some issues, like misconfiguring an IP address in my firewall and spelling commands wrong. Save yourself time and do things right on attempt #1 by being patient.
