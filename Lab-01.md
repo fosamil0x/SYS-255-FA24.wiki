@@ -5,7 +5,7 @@
 This lab involved getting the basics of our vCenter environments up and running. This mostly involved configuring a firewall, getting a workstation up and running, and testing the ability of both machines to connect properly. All of this occurred in vCenter. There were plenty of things that were new to me in this lab, including setting up a firewall, using flags when using commands in cmd/powershell, and creating a local administrator account on a windows machine. Nothing in this lab proved to be too difficult, but there were plenty of places where small mistakes could mess things up.
 
 ### Work Details
-
+<img width="1279" alt="Screenshot 2024-09-01 at 4 46 52 PM" src="https://github.com/user-attachments/assets/67a4b1fc-12a1-4ff1-985f-24ff811c69d1">
 * I used my firewall VM to configure WAN (em0) and LAN (em1) interfaces with IP addresses. I was able to test the connectivity of my firewall, and whether or not my DNS was working, by pinging champlain.edu.
 
 ### Lessons Learned
