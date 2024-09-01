@@ -13,6 +13,7 @@ This lab involved getting the basics of our vCenter environments up and running.
 
 * On my workstation, which is connected to the LAN from my firewall, I used powershell to run some simple commands. These commands allowed me to see what my hostname was and what my device's name was, as well as pinging a domain and define important IP addresses for the machine. All of this worked because I manually added a new admin account, changed the name of the device, set a static IP address, and set a preferred DNS.
 
+***
 ### New Concepts
 
 * One new thing for me from this lab was flags. Whenever I’ve used cmd or powershell, I have noticed that there are a bunch of different flags which can alter how a command is run. Despite seeing them a few times, I’ve never really poked around with any of them. This lab gave me a chance to try out a few and see why they can be so useful. For example, using -h (insert number here without the parentheses) with tracert will limit the amount of hops that tracert will do. By default, it will do 30 hops before stopping, so this can be useful for just determining the first few hops that packets take. Additionally, -n in Windows or -c in Linux can be used to determine the amount of pings that you want to send from your machine. This is great because Windows will do 4 before stopping, and Linux doesn’t stop unless you explicitly tell it to. Rather than dealing with that, you can make it so that the machine only performs 1 ping, which can greatly speed up the process of troubleshooting. 
