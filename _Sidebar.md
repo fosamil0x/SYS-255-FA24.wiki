@@ -1,4 +1,5 @@
 # Tech Journals
 ***
-* [[Lab 01]]
-* [[Lab 02]]
+* [[Lab 01]] - Environment Setup
+* [[Lab 02]] - ADDS + DNS
+* [[Lab 03]] - Linux + DHCP Prep
