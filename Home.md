@@ -1,1 +1,6 @@
-Welcome to the SYS-255-03 wiki! My Tech Journal for this class is available on the right ->
+Welcome to the SYS-255-03 wiki! Feel free to check out my Tech Journals here:
+
+[Lab 01 - Environment Setup](https://github.com/fosamil0x/SYS-255-FA24/wiki/Lab-01)
+[Lab 02 - ADDS + DNS](https://github.com/fosamil0x/SYS-255-FA24/wiki/Lab-02)
+[Lab 03 - Linux and DHCP Prep](https://github.com/fosamil0x/SYS-255-FA24/wiki/Lab-03)
+
