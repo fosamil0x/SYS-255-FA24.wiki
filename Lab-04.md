@@ -1,4 +1,4 @@
-# Lab 0
+# Lab 04
 ## DHCP Configuration
 ***
 ### Work Summary
@@ -25,7 +25,6 @@ This packet shows the IP address that is being requested, the hostname of the cl
 <img width="406" alt="image" src="https://github.com/user-attachments/assets/6cc00b8e-d939-45dc-be2f-b8713aba04b7">
 
 This looks fairly similar to the **Offer** that was made previously because it's all the same information. This includes the DHCP server's IP address, the lease time, the domain name server, and the domain name, as well as some additional information regarding the lease.
-
 ***
 ### Issues I Had
 * Relying on lab instructions. There are a few commands that required a bit of elbow grease in order to get them to work properly. Specifically, in order to view DHCP logs, I was supposed to run  `sudo cat /var/log/messages | grep wks01-luc`. This command did not work initally, but after some investigating, I found out that Rocky does not store logs here by default. In order to do this, I installed another service called rsyslog. After properly configuring this service, and then restarting both rsyslog and dhcp-server, I was able to get my logs to show up in the correct location of /var/log/messages.
@@ -34,8 +33,7 @@ This looks fairly similar to the **Offer** that was made previously because it's
 ### New Concepts
 * Configuring DHCP! This was completely new to me, but it gave me a good grasp on what DHCP is and how it works. Through configuring the service and viewing packets in Wireshark, I feel like I have a solid foundational understanding of DHCP.
 * Rocky OS! I'm also working with it a little bit in SEC-260, but it is proving to be a challenge still. I'm enjoying what I'm learning so far, but still adjusting for sure.
-* SSH! SSH is a way to connect from one box to another. This can allow remote access from one machine to another. It was cool to try this out in this lab to connect to my DHCP box from my Workstation box.
+* PuTTy! I'm pretty new to PuTTY, despite the program being on the older side. However, it's very user friendly and works well with ssh connections. It also allows you to save ssh sessions, so that's nice.
 ### Useful Links
-* [Rocky OS Networking Help](https://forums.rockylinux.org/t/testing-network-service-not-found/2457)
-* [Rocky OS Network Configuration](https://www.techrepublic.com/article/set-ip-rocky-linux/)
-* [Making a Wheel User](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-sudo-enabled-user-on-rocky-linux-8-quickstart)
+* [DHCP DORA Process](https://www.youtube.com/watch?v=TYhsvGTIFuQ)
+* [rsyslog Documentation](https://www.rsyslog.com/doc/installation/index.html)
