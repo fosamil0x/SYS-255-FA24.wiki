@@ -1,7 +1,7 @@
 # Tech Journals
 ***
-* [[Lab 1]] - Environment Setup
-* [[Lab 2]] - ADDS + DNS
-* [[Lab 3]] - Linux + DHCP Prep
-* [[Lab 4]] - DHCP Configuration
-* [[Lab 4.1]] - Linux File Permissions
+* [[Lab 01]] - Environment Setup
+* [[Lab 02]] - ADDS + DNS
+* [[Lab 03]] - Linux + DHCP Prep
+* [[Lab 04]] - DHCP Configuration
+* [[Lab 04.1]] - Linux File Permissions
