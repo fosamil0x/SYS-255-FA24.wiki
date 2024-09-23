@@ -5,3 +5,4 @@
 * [[Lab 03]] - Linux + DHCP Prep
 * [[Lab 04]] - DHCP Configuration
 * [[Lab 04.1]] - Linux File Permissions
+* [[Lab 04.2]] - Securing SSH
