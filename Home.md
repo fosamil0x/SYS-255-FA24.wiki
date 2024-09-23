@@ -4,4 +4,6 @@ Welcome to the SYS-255-03 wiki! Feel free to check out my Tech Journals here:
 * [Lab 02 - ADDS + DNS](https://github.com/fosamil0x/SYS-255-FA24/wiki/Lab-02)
 * [Lab 03 - Linux and DHCP Prep](https://github.com/fosamil0x/SYS-255-FA24/wiki/Lab-03)
 * [Lab 04 - DHCP Configuration](https://github.com/fosamil0x/SYS-255-FA24/wiki/Lab-04)
+* [Lab 04.1 - DHCP Configuration](https://github.com/fosamil0x/SYS-255-FA24/wiki/Lab-04.1)
+
 
