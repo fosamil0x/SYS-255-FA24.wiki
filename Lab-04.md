@@ -59,5 +59,6 @@ This looks fairly similar to the **Offer** that was made previously because it's
 * PuTTy! I'm pretty new to PuTTY, despite the program being on the older side. However, it's very user friendly and works well with ssh connections. It also allows you to save ssh sessions, so that's nice.
 ### Useful Links
 * [DHCP DORA Process](https://www.youtube.com/watch?v=TYhsvGTIFuQ)
+* [DHCP RFC](https://www.rfc-editor.org/rfc/rfc2131)
 * [rsyslog Documentation](https://www.rsyslog.com/doc/installation/index.html)
 * DHCP Links are throughout this tech journal, see Image Sources and DHCPNAK Video for more information
