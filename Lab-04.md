@@ -35,7 +35,7 @@ This looks fairly similar to the **Offer** that was made previously because it's
 
 [Image Source](https://www.neowin.net/forum/topic/1261230-dhcp-ack-packets-spamming-the-network/)
 
-* **Release** is the message that happens when a client gives up its lease voluntarily. These messages do not cause the server to send an ACK because a new lease is not created from them. A client can renew their lease if they want to, but it is not required. The client of this packet will now have an IP address of 0.0.0.0 because they are giving up their IP address. An example of a DHCPRELEASE packet can be seen in the screenshot below:
+* **RELEASE** is the message that happens when a client gives up its lease voluntarily. These messages do not cause the server to send an ACK because a new lease is not created from them. A client can renew their lease if they want to, but it is not required. The client of this packet will now have an IP address of 0.0.0.0 because they are giving up their IP address. An example of a DHCPRELEASE packet can be seen in the screenshot below:
 <img width="1363" alt="image" src="https://github.com/user-attachments/assets/0da6797f-d734-41a4-967e-c70aa83d9e20">
 
 [Image Source](https://www.youtube.com/watch?v=CPKIZUjyS7s)
@@ -43,6 +43,10 @@ This looks fairly similar to the **Offer** that was made previously because it's
 * **NAK** is the message that happens when a client requests an invalid IP address. The server tells the client that the address is not valid, and sends a DHCPNAK message. This means that the client must request a new address; one that is valid. A DCHPNAK message can help you figure out what went wrong by looking into IP address conflicts, expired leases, a client requesting an invalid IP address, or server configuration issues. The issue could lie elsewhere, but these are good places to start. The video link below provides more of a visual description of what DHCPNAK looks like: 
 
 [DHCPNAK Video](https://www.youtube.com/watch?v=BFP20O_qg48)
+
+* **DECLINE** is the message that happens when a client tells the server that it cannot accept an address. This is because the address being offered is one that is already in use. DHCPDecline messages often indicate IP conflicts or misconfigured DHCP scopes. Details of this packet should help indicate what went wrong. The video link below provides more of a visual description of what DHCPDECLINE looks like: 
+
+[DHCPDECLINE Video](https://www.youtube.com/watch?v=5GDKKKE7VFU)
 
 ***
 ### Issues I Had
