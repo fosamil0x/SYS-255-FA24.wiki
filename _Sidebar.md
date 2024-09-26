@@ -6,3 +6,4 @@
 * [[Lab 04]] - DHCP Configuration
 * [[Lab 04.1]] - Linux File Permissions
 * [[Lab 04.2]] - Securing SSH
+* [[Lab 05]] - ADDS Group Policy
