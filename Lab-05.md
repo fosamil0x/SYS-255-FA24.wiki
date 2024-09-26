@@ -23,6 +23,17 @@ I have a few simple strategies to help me study for the test. Overall, I believe
 3. Review previous lab assignment instructions.
 * This one is pretty obvious, but going over the materials that were given to complete the labs. This will help me prepare for the exam by reminding me of how I did things up to the point that we are at. 
 ***
+### Tips from Eastman
+* Allow [RFC 1918](https://tools.ietf.org/html/rfc1918) on PfSense after configuring
+* DHCP and ADDS can be built in parallel (time saver!)
+* In all cases, the netmask is 255.255.255.0
+* 10.0.5.X/24 nmtui
+* systemctl restart service
+* firewall-cmd permanent and reload
+* vSphere Network adapters --> “cabling”
+* Close all Windows IP configuration windows for changes to take effect
+* DNS records, refresh the page
+
 ### Useful Info
 * Lab documentation in Canvas
 * My lab submissions
