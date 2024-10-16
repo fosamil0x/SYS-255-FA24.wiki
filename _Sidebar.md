@@ -8,3 +8,4 @@
 * [[Lab 04.2]] - Securing SSH
 * [[Lab 05]] - ADDS Group Policy + Exam Prep
 * [[Lab 06]] - Server Core and Remote Admin Tools
+* [[Lab 07]] - DHCP is Down!
