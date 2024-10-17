@@ -9,3 +9,5 @@
 * [[Lab 05]] - ADDS Group Policy + Exam Prep
 * [[Lab 06]] - Server Core and Remote Admin Tools
 * [[Lab 07]] - DHCP is Down!
+* [[Lab 08.1]] - Linux Domain Join
+* [[Lab 08.2]] - Apache Install and Firewall Config
