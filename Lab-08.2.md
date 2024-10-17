@@ -1,25 +1,21 @@
-# Lab 08.1
-## Linux Domain Join
+# Lab 08.2
+## Apache Install and Firewall Config
 ***
 ### Work Summary
-* This lab involved installing realmd on a web server machine to join it to our domain. This was a fairly simple process that only used a few commands.  
+* This lab involved installing an Apache (httpd) service on a web server box and configuring the firewall to let it run on port 80 or 443. Overall, this was very very similar to what I have done in SEC 260, so I didn't have too bad of a time with this.   
 ### The Process
-* The steps below outline how I was able to install realmd for this lab:
-1. Using SSH on AD into my web vm, I used the following command to install realmd as instructed by the lab: 
+* The steps below outline how I was able to install apache for this lab:
+1. Install httpd on web01
+2. Create a file in /var/www/html called index.html to be the landing page of your webpage
+3. Enable and start httpd
 
-`Install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+* Once I got my httpd service up, I added both 80/tcp and 443/tcp to my firewall. This ensured that I could connect to the web server. I did this by using the commands `firewall-cmd --permanent --add-port=80/tcp` and `firewall-cmd --permanent --add-port=443/tcp`.
 
-2. After that finished installing, I used the command below to join my luc.local domain:
-
-`realm join --user=DOMAIN-ADMIN-USERNAME@DOMAIN_NAME.LOCAL DOMAINNAME.LOCAL`
-
-It's important to note that I tried doing this without capital letters at first and it did not work. After some light research, I found that it expects you to be using all uppercase. 
-
-After this command, I put in the password for my domain admin and that was it! If you want to verify that it worked, you can run `realm list` to verify that you have joined properly. Another way to verify that this worked is by checking if the machine that you joined is now in the Computers OU in Active Directory Users and Computers.
-
-Being able to join a Linux machine to a Windows domain is super helpful; mostly because it means you could use either OS in a domain for whatever you may find necessary!
+* Some ways to spot check throughout are:
+1. Run firewall-cmd --list-all to make sure ports are open and added properly
+2. Check if you can access the webserver by hostname and/or by IP address depending on what is necessary.
  
 ***
 ### Useful Links
-* [realmd Documentaion](https://www.freedesktop.org/software/realmd/)
-* [More realmd Documenation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/windows_integration_guide/ch-configuring_authentication)
+* [Apache documentation](https://httpd.apache.org/docs/)
+* [Using firewall-cmd](https://firewalld.org/documentation/man-pages/firewall-cmd.html)
