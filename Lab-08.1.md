@@ -7,7 +7,7 @@
 * The steps below outline how I was able to install realmd for this lab:
 1. Using SSH on AD into my web vm, I used the following command to install realmd as instructed by the lab: 
 
-`Install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+`yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
 
 2. After that finished installing, I used the command below to join my luc.local domain:
 
